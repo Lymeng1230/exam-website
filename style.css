@@ -1,0 +1,86 @@
+body {
+  font-family: 'Khmer OS Battambang', Arial, sans-serif;
+  background: #F5E6CC;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #3E2C23;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #3E2C23;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2B1D17;
+}
+
+.question-box {
+  margin-top: 20px;
+}
+
+.answer-btn {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+.answer-btn:hover {
+  background: #D4AF37;
+  color: white;
+}
+
+.timer {
+  text-align: right;
+  font-weight: bold;
+  color: red;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: #3E2C23;
+  color: white;
+  padding: 10px;
+}
+
+.table td {
+  padding: 8px;
+  border: 1px solid #ddd;
+}

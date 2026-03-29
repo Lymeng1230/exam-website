@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="timer" id="timer"></div>
+
+  <div class="question-box">
+    <h3 id="question"></h3>
+    <div id="answers"></div>
+  </div>
+
+  <div style="display:flex; gap:10px; margin-top:20px;">
+  <button id="backBtn" onclick="back()">Back</button>
+  <button id="nextBtn" onclick="next()">Next</button>
+  <button id="submitBtn" onclick="submitExam()">Submit</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

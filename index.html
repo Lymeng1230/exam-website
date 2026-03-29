@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Angkor Knowledge Contest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🇰🇭 Angkor Knowledge Contest</h1>
+  <h2>Registration</h2>
+
+  <input id="id" placeholder="លេខរៀង">
+  <input id="name" placeholder="ឈ្មោះ">
+  
+  <select id="gender">
+    <option>ភេទ</option>
+    <option>ប្រុស</option>
+    <option>ស្រី</option>
+  </select>
+
+  <input id="school" placeholder="ឈ្មោះសាលា">
+
+  <button onclick="start()">ចាប់ផ្តើមប្រឡង</button>
+</div>
+
+<script>
+function start(){
+  localStorage.setItem("student_id", id.value);
+  localStorage.setItem("name", name.value);
+  localStorage.setItem("gender", gender.value);
+  localStorage.setItem("school", school.value);
+  window.location = "exam.html";
+}
+</script>
+
+</body>
+</html>
